@@ -1,0 +1,191 @@
+[
+  {
+    "id": "movie-dune",
+    "title": "Dune",
+    "synopsis": "Paul Atréides doit se rendre sur la planète Arrakis.",
+    "year": 2021,
+    "duration": 155,
+    "genres": [
+      "Science Fiction"
+    ],
+    "tags": [
+      "Action",
+      "Aventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uhtFyhJo9GwMyLA6NrQLmx9zCqL.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=8g18jFHCLXk",
+    "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "subtitles": [
+      {
+        "lang": "en",
+        "label": "English",
+        "url": "https://bitdash-a.akamaihd.net/content/sintel/subtitles/subtitles_en.vtt"
+      }
+    ],
+    "published": true,
+    "featured": true,
+    "hero": true,
+    "createdAt": "2023-10-01T00:00:00.000Z",
+    "views": 240
+  },
+  {
+    "id": "movie-blade-runner-2049",
+    "title": "Blade Runner 2049",
+    "synopsis": "Un jeune blade runner découvre un secret enfoui depuis longtemps.",
+    "year": 2017,
+    "duration": 164,
+    "genres": [
+      "Science Fiction"
+    ],
+    "tags": [
+      "Cyberpunk"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/aMpyrCizvSdc0UIMblJ1srVgAEF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9n2tJBplPzgSgGg0FRjRQ9l8o5i.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=gCcx85zbxz4",
+    "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "subtitles": [],
+    "published": true,
+    "featured": false,
+    "hero": false,
+    "createdAt": "2023-11-10T00:00:00.000Z",
+    "views": 120
+  },
+  {
+    "id": "movie-spiderverse",
+    "title": "Spider-Man: New Generation",
+    "synopsis": "Miles Morales devient Spider-Man et rencontre des versions parallèles.",
+    "year": 2018,
+    "duration": 117,
+    "genres": [
+      "Animation",
+      "Action"
+    ],
+    "tags": [
+      "Super-héros"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+    "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "subtitles": [],
+    "published": true,
+    "featured": true,
+    "hero": false,
+    "createdAt": "2023-11-15T00:00:00.000Z",
+    "views": 310
+  },
+  {
+    "id": "movie-arrival",
+    "title": "Premier Contact",
+    "synopsis": "Une linguiste est recrutée pour communiquer avec des extraterrestres.",
+    "year": 2016,
+    "duration": 116,
+    "genres": [
+      "Science Fiction"
+    ],
+    "tags": [
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/yIZ1xendyqKvY3FGeeUYUd5X9Mm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6eW8s23Y0uDl8oTiFIkou7f0MIC.jpg",
+    "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "subtitles": [],
+    "published": true,
+    "featured": false,
+    "hero": false,
+    "createdAt": "2023-11-20T00:00:00.000Z",
+    "views": 90
+  },
+  {
+    "id": "movie-la-haut",
+    "title": "Là-Haut",
+    "synopsis": "Carl et Russell embarquent pour une aventure dans la jungle sud-américaine.",
+    "year": 2009,
+    "duration": 96,
+    "genres": [
+      "Animation",
+      "Famille"
+    ],
+    "tags": [
+      "Aventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/9oQ3t9beZOfwoRVnK1zK1w0AYwB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9QusGjxcYvfPD1THg6oW3RLeNn7.jpg",
+    "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTI.mp4",
+    "subtitles": [],
+    "published": true,
+    "featured": false,
+    "hero": false,
+    "createdAt": "2023-11-25T00:00:00.000Z",
+    "views": 65
+  },
+  {
+    "id": "movie-suzume",
+    "title": "Suzume",
+    "synopsis": "Une jeune fille aide un mystérieux voyageur à fermer des portes qui déclenchent des catastrophes.",
+    "year": 2022,
+    "duration": 122,
+    "genres": [
+      "Animation",
+      "Fantastique"
+    ],
+    "tags": [
+      "Anime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ybLyVwBEm90ijMiWQ07dpcE1R1r.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6b7swgQ4ZC7qdt9D8MyuKrruJKT.jpg",
+    "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "subtitles": [],
+    "published": true,
+    "featured": false,
+    "hero": false,
+    "createdAt": "2023-12-01T00:00:00.000Z",
+    "views": 45
+  },
+  {
+    "id": "movie-your-name",
+    "title": "Your Name",
+    "synopsis": "Deux adolescents échangent mystérieusement leurs corps.",
+    "year": 2016,
+    "duration": 107,
+    "genres": [
+      "Animation",
+      "Romance"
+    ],
+    "tags": [
+      "Anime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7WJjFviFBffEJvkAms4uWwbcVUk.jpg",
+    "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "subtitles": [],
+    "published": true,
+    "featured": false,
+    "hero": false,
+    "createdAt": "2023-12-02T00:00:00.000Z",
+    "views": 70
+  },
+  {
+    "id": "movie-oldboy",
+    "title": "Oldboy",
+    "synopsis": "Un homme emprisonné pendant 15 ans cherche à se venger.",
+    "year": 2003,
+    "duration": 120,
+    "genres": [
+      "Thriller"
+    ],
+    "tags": [
+      "Corée"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oyK8KfDdyEiobUuVJl9V7f3ElhM.jpg",
+    "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+    "subtitles": [],
+    "published": true,
+    "featured": false,
+    "hero": false,
+    "createdAt": "2023-12-03T00:00:00.000Z",
+    "views": 110
+  }
+]
