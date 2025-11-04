@@ -1,0 +1,201 @@
+{
+  "slug": "arcane",
+  "title": "Arcane",
+  "synopsis": "Deux sœurs se retrouvent dans un conflit alimenté par la magie.",
+  "genres": [
+    "Animation",
+    "Action"
+  ],
+  "tags": [
+    "League of Legends"
+  ],
+  "year": 2021,
+  "poster": "https://image.tmdb.org/t/p/w500/kMMWv0YB2nq8J0uQv0UP95Fz9O2.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/original/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+  "createdAt": "2023-11-01T00:00:00.000Z",
+  "published": true,
+  "featured": true,
+  "hero": false,
+  "seasons": [
+    {
+      "seasonNumber": 1,
+      "description": "Les débuts de Vi et Powder.",
+      "episodes": [
+        {
+          "id": "1-1-59efa7",
+          "season": 1,
+          "episode": 1,
+          "title": "Épisode 1",
+          "synopsis": "Résumé de l'épisode 1.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-11-03T09:41:26.692Z",
+          "views": 130
+        },
+        {
+          "id": "1-2-073554",
+          "season": 1,
+          "episode": 2,
+          "title": "Épisode 2",
+          "synopsis": "Résumé de l'épisode 2.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-11-02T09:41:26.703Z",
+          "views": 198
+        },
+        {
+          "id": "1-3-7783e4",
+          "season": 1,
+          "episode": 3,
+          "title": "Épisode 3",
+          "synopsis": "Résumé de l'épisode 3.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-11-01T09:41:26.703Z",
+          "views": 173
+        },
+        {
+          "id": "1-4-ae812b",
+          "season": 1,
+          "episode": 4,
+          "title": "Épisode 4",
+          "synopsis": "Résumé de l'épisode 4.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-10-31T09:41:26.703Z",
+          "views": 27
+        },
+        {
+          "id": "1-5-dbb1bd",
+          "season": 1,
+          "episode": 5,
+          "title": "Épisode 5",
+          "synopsis": "Résumé de l'épisode 5.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-10-30T09:41:26.703Z",
+          "views": 35
+        },
+        {
+          "id": "1-6-e20f9f",
+          "season": 1,
+          "episode": 6,
+          "title": "Épisode 6",
+          "synopsis": "Résumé de l'épisode 6.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-10-29T09:41:26.703Z",
+          "views": 86
+        }
+      ]
+    },
+    {
+      "seasonNumber": 2,
+      "description": "Nouvelles alliances",
+      "episodes": [
+        {
+          "id": "2-1-1a382b",
+          "season": 2,
+          "episode": 1,
+          "title": "Épisode 1",
+          "synopsis": "Résumé de l'épisode 1.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-11-03T09:41:26.703Z",
+          "views": 117
+        },
+        {
+          "id": "2-2-0ef3b4",
+          "season": 2,
+          "episode": 2,
+          "title": "Épisode 2",
+          "synopsis": "Résumé de l'épisode 2.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-11-02T09:41:26.704Z",
+          "views": 77
+        },
+        {
+          "id": "2-3-a65cfc",
+          "season": 2,
+          "episode": 3,
+          "title": "Épisode 3",
+          "synopsis": "Résumé de l'épisode 3.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-11-01T09:41:26.704Z",
+          "views": 50
+        },
+        {
+          "id": "2-4-c02e32",
+          "season": 2,
+          "episode": 4,
+          "title": "Épisode 4",
+          "synopsis": "Résumé de l'épisode 4.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-10-31T09:41:26.704Z",
+          "views": 191
+        },
+        {
+          "id": "2-5-bb2f12",
+          "season": 2,
+          "episode": 5,
+          "title": "Épisode 5",
+          "synopsis": "Résumé de l'épisode 5.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-10-30T09:41:26.704Z",
+          "views": 35
+        },
+        {
+          "id": "2-6-887055",
+          "season": 2,
+          "episode": 6,
+          "title": "Épisode 6",
+          "synopsis": "Résumé de l'épisode 6.",
+          "duration": 45,
+          "streamUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "subtitles": [],
+          "poster": "https://image.tmdb.org/t/p/w500/dF2hYLRh3SeDsICoV43vAo9gE9V.jpg",
+          "published": true,
+          "createdAt": "2025-10-29T09:41:26.704Z",
+          "views": 26
+        }
+      ]
+    }
+  ]
+}

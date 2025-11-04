@@ -1,0 +1,57 @@
+[
+  {
+    "id": "cat-continue",
+    "name": "Continuer",
+    "slug": "continue-watching",
+    "type": "mixed",
+    "order": 0,
+    "system": true
+  },
+  {
+    "id": "cat-trending",
+    "name": "Tendances",
+    "slug": "trending",
+    "type": "mixed",
+    "order": 1,
+    "system": true
+  },
+  {
+    "id": "cat-most",
+    "name": "Les plus vus",
+    "slug": "most-viewed",
+    "type": "mixed",
+    "order": 2,
+    "system": true
+  },
+  {
+    "id": "cat-new",
+    "name": "Nouveautés",
+    "slug": "new-releases",
+    "type": "mixed",
+    "order": 3,
+    "system": true
+  },
+  {
+    "id": "cat-anime",
+    "name": "Anime",
+    "slug": "anime",
+    "type": "mixed",
+    "order": 4,
+    "system": false,
+    "tags": [
+      "Animation",
+      "Anime"
+    ]
+  },
+  {
+    "id": "cat-action",
+    "name": "Action",
+    "slug": "action",
+    "type": "mixed",
+    "order": 5,
+    "system": false,
+    "tags": [
+      "Action"
+    ]
+  }
+]
